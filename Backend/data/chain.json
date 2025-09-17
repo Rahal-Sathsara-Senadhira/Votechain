@@ -1,0 +1,17 @@
+{
+  "topics": [],
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": 1758111401136,
+      "vote": {
+        "topicId": "genesis",
+        "candidate": "-",
+        "voterHash": "-"
+      },
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "nonce": 2,
+      "hash": "082bce4196be90444ec54ebcce47d4848eef9538c819947c9eb966bdbf510c40"
+    }
+  ]
+}
